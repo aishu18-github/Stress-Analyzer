@@ -1,0 +1,15 @@
+# Backend (FastAPI) Dependencies
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.8.2
+python-multipart==0.0.9
+requests==2.32.3
+
+# Frontend (Streamlit) & Data Processing Dependencies
+streamlit==1.36.0
+pandas==2.2.2
+plotly==5.22.0
+numpy==1.26.4
+
+# ML/Training Dependencies
+scikit-learn==1.5.2
